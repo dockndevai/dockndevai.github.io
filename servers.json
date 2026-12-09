@@ -4,7 +4,7 @@
     "description": "MCP server for Apache Kafka — monitor & manage clusters, topics, and consumer groups (with lag), with security modes and access-control flags.",
     "html_url": "https://github.com/dockndevai/mcp-kafka",
     "homepage": "https://dockndevai.github.io/",
-    "stars": 2,
+    "stars": 3,
     "language": "TypeScript",
     "topics": [
       "apache-kafka",
@@ -19,8 +19,8 @@
     "mcpName": "io.github.dockndevai/mcp-kafka",
     "install": "npx -y @dockndevai/mcp-kafka",
     "downloads": {
-      "total": 4293,
-      "last30": 1808
+      "total": 4343,
+      "last30": 1803
     }
   },
   {
@@ -43,8 +43,8 @@
     "mcpName": "io.github.dockndevai/mcp-kubernetes",
     "install": "npx -y @dockndevai/mcp-kubernetes",
     "downloads": {
-      "total": 3335,
-      "last30": 710
+      "total": 3381,
+      "last30": 704
     }
   },
   {
@@ -67,8 +67,8 @@
     "mcpName": "io.github.dockndevai/mcp-azure-devops",
     "install": "npx -y @dockndevai/mcp-azure-devops",
     "downloads": {
-      "total": 3301,
-      "last30": 633
+      "total": 3345,
+      "last30": 636
     }
   },
   {
@@ -91,8 +91,8 @@
     "mcpName": "io.github.dockndevai/mcp-azure",
     "install": "npx -y @dockndevai/mcp-azure",
     "downloads": {
-      "total": 3045,
-      "last30": 515
+      "total": 3100,
+      "last30": 516
     }
   },
   {
@@ -114,8 +114,8 @@
     "mcpName": "io.github.dockndevai/mcp-keycloak",
     "install": "npx -y @dockndevai/mcp-keycloak",
     "downloads": {
-      "total": 2981,
-      "last30": 541
+      "total": 3022,
+      "last30": 546
     }
   },
   {
@@ -139,8 +139,8 @@
     "mcpName": "io.github.dockndevai/mcp-percona-pg",
     "install": "npx -y @dockndevai/mcp-percona-pg",
     "downloads": {
-      "total": 2913,
-      "last30": 574
+      "total": 2953,
+      "last30": 571
     }
   },
   {
@@ -163,8 +163,8 @@
     "mcpName": "io.github.dockndevai/mcp-clickhouse",
     "install": "npx -y @dockndevai/mcp-clickhouse",
     "downloads": {
-      "total": 2891,
-      "last30": 613
+      "total": 2936,
+      "last30": 623
     }
   },
   {
@@ -187,8 +187,8 @@
     "mcpName": "io.github.dockndevai/mcp-debezium",
     "install": "npx -y @dockndevai/mcp-debezium",
     "downloads": {
-      "total": 2779,
-      "last30": 568
+      "total": 2829,
+      "last30": 583
     }
   },
   {
@@ -204,8 +204,8 @@
     "mcpName": "io.github.dockndevai/mcp-grafana",
     "install": "npx -y @dockndevai/mcp-grafana",
     "downloads": {
-      "total": 2623,
-      "last30": 575
+      "total": 2656,
+      "last30": 573
     }
   },
   {
@@ -229,8 +229,8 @@
     "mcpName": "io.github.dockndevai/mcp-oci",
     "install": "npx -y @dockndevai/mcp-oci",
     "downloads": {
-      "total": 2373,
-      "last30": 644
+      "total": 2419,
+      "last30": 652
     }
   },
   {
@@ -255,8 +255,8 @@
     "mcpName": "io.github.dockndevai/mcp-outlook",
     "install": "npx -y @dockndevai/mcp-outlook",
     "downloads": {
-      "total": 2177,
-      "last30": 606
+      "total": 2233,
+      "last30": 609
     }
   },
   {
@@ -282,8 +282,8 @@
     "mcpName": "io.github.dockndevai/ossian-mcp",
     "install": "npx -y ossian-mcp",
     "downloads": {
-      "total": 1781,
-      "last30": 469
+      "total": 1817,
+      "last30": 468
     }
   },
   {
@@ -307,8 +307,25 @@
     "mcpName": "io.github.dockndevai/mcp-cdp",
     "install": "npx -y @dockndevai/mcp-cdp",
     "downloads": {
-      "total": 1498,
-      "last30": 550
+      "total": 1537,
+      "last30": 552
+    }
+  },
+  {
+    "name": "mcp-macos",
+    "description": "Safe-by-default MCP server to observe & operate a Mac — files, processes, apps, shell, AppleScript, GUI.",
+    "html_url": "https://github.com/dockndevai/mcp-macos",
+    "homepage": "https://dockndevai.github.io/",
+    "stars": 0,
+    "language": "TypeScript",
+    "topics": [],
+    "npm": "@dockndevai/mcp-macos",
+    "pypi": null,
+    "mcpName": "io.github.dockndevai/mcp-macos",
+    "install": "npx -y @dockndevai/mcp-macos",
+    "downloads": {
+      "total": 1512,
+      "last30": 446
     }
   },
   {
@@ -333,25 +350,8 @@
     "mcpName": "io.github.dockndevai/mcp-mac-control",
     "install": "npx -y @dockndevai/mcp-mac-control",
     "downloads": {
-      "total": 1338,
-      "last30": 419
-    }
-  },
-  {
-    "name": "mcp-macos",
-    "description": "Safe-by-default MCP server to observe & operate a Mac — files, processes, apps, shell, AppleScript, GUI.",
-    "html_url": "https://github.com/dockndevai/mcp-macos",
-    "homepage": "https://dockndevai.github.io/",
-    "stars": 0,
-    "language": "TypeScript",
-    "topics": [],
-    "npm": "@dockndevai/mcp-macos",
-    "pypi": null,
-    "mcpName": "io.github.dockndevai/mcp-macos",
-    "install": "npx -y @dockndevai/mcp-macos",
-    "downloads": {
-      "total": 1313,
-      "last30": 444
+      "total": 1378,
+      "last30": 423
     }
   },
   {
@@ -376,8 +376,8 @@
     "mcpName": "io.github.dockndevai/mcp-teams",
     "install": "npx -y @dockndevai/mcp-teams",
     "downloads": {
-      "total": 1238,
-      "last30": 492
+      "total": 1280,
+      "last30": 491
     }
   },
   {
@@ -401,8 +401,8 @@
     "mcpName": "io.github.dockndevai/mcp-openshift",
     "install": "npx -y @dockndevai/mcp-openshift",
     "downloads": {
-      "total": 1080,
-      "last30": 401
+      "total": 1120,
+      "last30": 400
     }
   },
   {
@@ -427,33 +427,8 @@
     "mcpName": "io.github.dockndevai/mcp-github-enterprise",
     "install": "npx -y @dockndevai/mcp-github-enterprise",
     "downloads": {
-      "total": 1038,
-      "last30": 537
-    }
-  },
-  {
-    "name": "mcp-android",
-    "description": "MCP server to control an Android device over ADB — screenshots, taps, typing, app launch, alarms, notifications — safe-by-default with access modes and gated destructive ops.",
-    "html_url": "https://github.com/dockndevai/mcp-android",
-    "homepage": null,
-    "stars": 0,
-    "language": "TypeScript",
-    "topics": [
-      "adb",
-      "android",
-      "device-control",
-      "llm",
-      "mcp",
-      "mobile",
-      "model-context-protocol"
-    ],
-    "npm": "@dockndevai/mcp-android",
-    "pypi": null,
-    "mcpName": "io.github.dockndevai/mcp-android",
-    "install": "npx -y @dockndevai/mcp-android",
-    "downloads": {
-      "total": 676,
-      "last30": 480
+      "total": 1045,
+      "last30": 530
     }
   },
   {
@@ -478,8 +453,33 @@
     "mcpName": "io.github.dockndevai/mcp-ios",
     "install": "npx -y @dockndevai/mcp-ios",
     "downloads": {
-      "total": 669,
-      "last30": 474
+      "total": 1009,
+      "last30": 479
+    }
+  },
+  {
+    "name": "mcp-android",
+    "description": "MCP server to control an Android device over ADB — screenshots, taps, typing, app launch, alarms, notifications — safe-by-default with access modes and gated destructive ops.",
+    "html_url": "https://github.com/dockndevai/mcp-android",
+    "homepage": null,
+    "stars": 0,
+    "language": "TypeScript",
+    "topics": [
+      "adb",
+      "android",
+      "device-control",
+      "llm",
+      "mcp",
+      "mobile",
+      "model-context-protocol"
+    ],
+    "npm": "@dockndevai/mcp-android",
+    "pypi": null,
+    "mcpName": "io.github.dockndevai/mcp-android",
+    "install": "npx -y @dockndevai/mcp-android",
+    "downloads": {
+      "total": 1003,
+      "last30": 487
     }
   },
   {
@@ -504,8 +504,8 @@
     "mcpName": "io.github.dockndevai/mcp-postgres",
     "install": "npx -y @dockndevai/mcp-postgres",
     "downloads": {
-      "total": 397,
-      "last30": 397
+      "total": 405,
+      "last30": 405
     }
   },
   {
@@ -531,7 +531,7 @@
     "install": "pipx install mcp-laya",
     "downloads": {
       "total": null,
-      "last30": 383
+      "last30": 382
     }
   }
 ]
