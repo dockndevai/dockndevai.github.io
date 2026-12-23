@@ -19,8 +19,8 @@
     "mcpName": "io.github.dockndevai/mcp-kafka",
     "install": "npx -y @dockndevai/mcp-kafka",
     "downloads": {
-      "total": 4655,
-      "last30": 2005
+      "total": 4690,
+      "last30": 2028
     }
   },
   {
@@ -43,8 +43,8 @@
     "mcpName": "io.github.dockndevai/mcp-kubernetes",
     "install": "npx -y @dockndevai/mcp-kubernetes",
     "downloads": {
-      "total": 3699,
-      "last30": 841
+      "total": 3726,
+      "last30": 854
     }
   },
   {
@@ -67,8 +67,8 @@
     "mcpName": "io.github.dockndevai/mcp-azure-devops",
     "install": "npx -y @dockndevai/mcp-azure-devops",
     "downloads": {
-      "total": 3602,
-      "last30": 764
+      "total": 3623,
+      "last30": 767
     }
   },
   {
@@ -91,7 +91,7 @@
     "mcpName": "io.github.dockndevai/mcp-azure",
     "install": "npx -y @dockndevai/mcp-azure",
     "downloads": {
-      "total": 3387,
+      "total": 3400,
       "last30": 692
     }
   },
@@ -116,8 +116,31 @@
     "mcpName": "io.github.dockndevai/mcp-percona-pg",
     "install": "npx -y @dockndevai/mcp-percona-pg",
     "downloads": {
-      "total": 3335,
-      "last30": 826
+      "total": 3354,
+      "last30": 831
+    }
+  },
+  {
+    "name": "mcp-keycloak",
+    "description": "MCP server for Keycloak — multi-realm admin with security modes (read-only/read-write/admin) and access-control flags.",
+    "html_url": "https://github.com/dockndevai/mcp-keycloak",
+    "homepage": "https://dockndevai.github.io/",
+    "stars": 1,
+    "language": "TypeScript",
+    "topics": [
+      "iam",
+      "keycloak",
+      "llm",
+      "mcp",
+      "model-context-protocol"
+    ],
+    "npm": "@dockndevai/mcp-keycloak",
+    "pypi": null,
+    "mcpName": "io.github.dockndevai/mcp-keycloak",
+    "install": "npx -y @dockndevai/mcp-keycloak",
+    "downloads": {
+      "total": 3306,
+      "last30": 713
     }
   },
   {
@@ -140,31 +163,8 @@
     "mcpName": "io.github.dockndevai/mcp-clickhouse",
     "install": "npx -y @dockndevai/mcp-clickhouse",
     "downloads": {
-      "total": 3279,
-      "last30": 824
-    }
-  },
-  {
-    "name": "mcp-keycloak",
-    "description": "MCP server for Keycloak — multi-realm admin with security modes (read-only/read-write/admin) and access-control flags.",
-    "html_url": "https://github.com/dockndevai/mcp-keycloak",
-    "homepage": "https://dockndevai.github.io/",
-    "stars": 1,
-    "language": "TypeScript",
-    "topics": [
-      "iam",
-      "keycloak",
-      "llm",
-      "mcp",
-      "model-context-protocol"
-    ],
-    "npm": "@dockndevai/mcp-keycloak",
-    "pypi": null,
-    "mcpName": "io.github.dockndevai/mcp-keycloak",
-    "install": "npx -y @dockndevai/mcp-keycloak",
-    "downloads": {
-      "total": 3271,
-      "last30": 692
+      "total": 3298,
+      "last30": 827
     }
   },
   {
@@ -187,8 +187,8 @@
     "mcpName": "io.github.dockndevai/mcp-debezium",
     "install": "npx -y @dockndevai/mcp-debezium",
     "downloads": {
-      "total": 3103,
-      "last30": 725
+      "total": 3122,
+      "last30": 738
     }
   },
   {
@@ -204,8 +204,8 @@
     "mcpName": "io.github.dockndevai/mcp-grafana",
     "install": "npx -y @dockndevai/mcp-grafana",
     "downloads": {
-      "total": 2891,
-      "last30": 698
+      "total": 2904,
+      "last30": 699
     }
   },
   {
@@ -229,8 +229,8 @@
     "mcpName": "io.github.dockndevai/mcp-oci",
     "install": "npx -y @dockndevai/mcp-oci",
     "downloads": {
-      "total": 2648,
-      "last30": 733
+      "total": 2671,
+      "last30": 742
     }
   },
   {
@@ -255,8 +255,8 @@
     "mcpName": "io.github.dockndevai/mcp-outlook",
     "install": "npx -y @dockndevai/mcp-outlook",
     "downloads": {
-      "total": 2460,
-      "last30": 696
+      "total": 2478,
+      "last30": 706
     }
   },
   {
@@ -282,8 +282,8 @@
     "mcpName": "io.github.dockndevai/ossian-mcp",
     "install": "npx -y ossian-mcp",
     "downloads": {
-      "total": 2032,
-      "last30": 588
+      "total": 2047,
+      "last30": 594
     }
   },
   {
@@ -307,8 +307,8 @@
     "mcpName": "io.github.dockndevai/mcp-cdp",
     "install": "npx -y @dockndevai/mcp-cdp",
     "downloads": {
-      "total": 1720,
-      "last30": 618
+      "total": 1733,
+      "last30": 615
     }
   },
   {
@@ -324,8 +324,8 @@
     "mcpName": "io.github.dockndevai/mcp-macos",
     "install": "npx -y @dockndevai/mcp-macos",
     "downloads": {
-      "total": 1656,
-      "last30": 520
+      "total": 1671,
+      "last30": 531
     }
   },
   {
@@ -350,8 +350,8 @@
     "mcpName": "io.github.dockndevai/mcp-mac-control",
     "install": "npx -y @dockndevai/mcp-mac-control",
     "downloads": {
-      "total": 1529,
-      "last30": 511
+      "total": 1541,
+      "last30": 517
     }
   },
   {
@@ -376,8 +376,8 @@
     "mcpName": "io.github.dockndevai/mcp-teams",
     "install": "npx -y @dockndevai/mcp-teams",
     "downloads": {
-      "total": 1444,
-      "last30": 539
+      "total": 1458,
+      "last30": 545
     }
   },
   {
@@ -401,33 +401,8 @@
     "mcpName": "io.github.dockndevai/mcp-openshift",
     "install": "npx -y @dockndevai/mcp-openshift",
     "downloads": {
-      "total": 1252,
-      "last30": 469
-    }
-  },
-  {
-    "name": "mcp-android",
-    "description": "MCP server to control an Android device over ADB — screenshots, taps, typing, app launch, alarms, notifications — safe-by-default with access modes and gated destructive ops.",
-    "html_url": "https://github.com/dockndevai/mcp-android",
-    "homepage": null,
-    "stars": 0,
-    "language": "TypeScript",
-    "topics": [
-      "adb",
-      "android",
-      "device-control",
-      "llm",
-      "mcp",
-      "mobile",
-      "model-context-protocol"
-    ],
-    "npm": "@dockndevai/mcp-android",
-    "pypi": null,
-    "mcpName": "io.github.dockndevai/mcp-android",
-    "install": "npx -y @dockndevai/mcp-android",
-    "downloads": {
-      "total": 1177,
-      "last30": 562
+      "total": 1264,
+      "last30": 476
     }
   },
   {
@@ -452,8 +427,33 @@
     "mcpName": "io.github.dockndevai/mcp-github-enterprise",
     "install": "npx -y @dockndevai/mcp-github-enterprise",
     "downloads": {
-      "total": 1176,
-      "last30": 536
+      "total": 1196,
+      "last30": 553
+    }
+  },
+  {
+    "name": "mcp-android",
+    "description": "MCP server to control an Android device over ADB — screenshots, taps, typing, app launch, alarms, notifications — safe-by-default with access modes and gated destructive ops.",
+    "html_url": "https://github.com/dockndevai/mcp-android",
+    "homepage": null,
+    "stars": 0,
+    "language": "TypeScript",
+    "topics": [
+      "adb",
+      "android",
+      "device-control",
+      "llm",
+      "mcp",
+      "mobile",
+      "model-context-protocol"
+    ],
+    "npm": "@dockndevai/mcp-android",
+    "pypi": null,
+    "mcpName": "io.github.dockndevai/mcp-android",
+    "install": "npx -y @dockndevai/mcp-android",
+    "downloads": {
+      "total": 1192,
+      "last30": 573
     }
   },
   {
@@ -478,8 +478,8 @@
     "mcpName": "io.github.dockndevai/mcp-ios",
     "install": "npx -y @dockndevai/mcp-ios",
     "downloads": {
-      "total": 1144,
-      "last30": 526
+      "total": 1156,
+      "last30": 529
     }
   },
   {
@@ -504,8 +504,8 @@
     "mcpName": "io.github.dockndevai/mcp-postgres",
     "install": "npx -y @dockndevai/mcp-postgres",
     "downloads": {
-      "total": 499,
-      "last30": 499
+      "total": 514,
+      "last30": 514
     }
   },
   {
@@ -531,7 +531,7 @@
     "install": "pipx install mcp-laya",
     "downloads": {
       "total": null,
-      "last30": 370
+      "last30": 372
     }
   }
 ]
