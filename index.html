@@ -12,12 +12,14 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Ankit Verma (dockndevai) — AI agents, identity &amp; platform engineering</title>
-  <meta name="description" content="Ankit Verma (dockndevai) builds safe-by-default, open-source engineering across AI agents, identity and data platforms: 22 Model Context Protocol (MCP) servers for Kubernetes, Kafka, ClickHouse, Azure, OCI, Keycloak, Postgres & more; Keycloak SPIs (configurable theme, per-realm database routing); RAG on Spring AI (Ossian) and an LLM gateway on Spring Cloud; on-device decision models (Laya); voice assistants; and runnable Kubernetes labs. Read-only by default, allowlisted, audited." />
+  <meta name="description" content="Ankit Verma (dockndevai): 22 open-source, safe-by-default MCP servers for Kubernetes, Kafka, Keycloak, Postgres and more. Read-only by default." />
   <meta name="keywords" content="Ankit Verma, dockndevai, safe-by-default, AI agents, Model Context Protocol, MCP server, Keycloak SPI, Keycloak theme, Keycloak multi-tenant, realm database router, RAG, Spring AI, pgvector, LLM gateway, Spring Cloud Gateway, vLLM, Ollama, on-device AI, ONNX decision model, Laya, Kubernetes, OpenShift, Kafka, ClickHouse, Debezium, Percona PostgreSQL, OCI, Azure, Grafana, AI guardrails, DevOps AI, platform engineering, infrastructure automation" />
   <meta name="author" content="Ankit Verma (dockndevai)" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://dockndevai.github.io/" />
   <meta name="google-site-verification" content="y5tKobgDSY8a6qCnIfcEqO3Pr9i-t6x-h8dti9lDzPE" />
+  <!-- Bing Webmaster Tools: replace TODO-BING-CODE with the code from Bing, then uncomment (see docs/SEO.md). -->
+  <!-- <meta name="msvalidate.01" content="TODO-BING-CODE" /> -->
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
@@ -28,12 +30,16 @@
   <meta property="og:image" content="https://dockndevai.github.io/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="dockndevai: 22 safe-by-default MCP servers for AI agents" />
+  <meta property="og:locale" content="en_US" />
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Ankit Verma (dockndevai) — AI agents, identity & platform engineering" />
   <meta name="twitter:description" content="Safe-by-default open source: 22 MCP servers, Keycloak SPIs, RAG on Spring AI, an LLM gateway, on-device decision models, voice assistants, and Kubernetes labs. Read-only by default." />
   <meta name="twitter:image" content="https://dockndevai.github.io/og-image.png" />
+  <meta name="twitter:site" content="@dockndevai" />
+  <meta name="twitter:creator" content="@dockndevai" />
 
   <meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)" />
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
@@ -48,6 +54,7 @@
     "dateModified": "2026-11-07",
     "mainEntity": {
       "@type": "Person",
+      "@id": "https://dockndevai.github.io/#person",
       "name": "Ankit Verma",
       "alternateName": "dockndevai",
       "url": "https://dockndevai.github.io/",
@@ -65,6 +72,36 @@
     }
   }
   </script>
+  <!-- Structured data: the site and its publisher (linked by @id) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://dockndevai.github.io/#website",
+    "url": "https://dockndevai.github.io/",
+    "name": "dockndevai",
+    "description": "Open-source, safe-by-default MCP servers and platforms by Ankit Verma.",
+    "inLanguage": "en",
+    "publisher": {"@id": "https://dockndevai.github.io/#person"},
+    "author": {"@id": "https://dockndevai.github.io/#person"}
+  }
+  </script>
+  <!-- Structured data: FAQ (mirrors the visible #faq section) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://dockndevai.github.io/#faq-page",
+    "mainEntity": [
+      {"@type":"Question","name":"What is an MCP server?","acceptedAnswer":{"@type":"Answer","text":"A Model Context Protocol (MCP) server lets an AI agent use a real system through a standard set of tools. Each of the 22 dockndevai servers runs over stdio and starts read-only, so an agent can inspect a system before you let it change anything."}},
+      {"@type":"Question","name":"What is an MCP server for Kafka?","acceptedAnswer":{"@type":"Answer","text":"mcp-kafka lets an agent monitor and manage Apache Kafka clusters, topics and consumer groups (with lag), with security modes and access-control flags. Install it with npx -y @dockndevai/mcp-kafka. mcp-debezium covers Debezium and Kafka Connect connectors."}},
+      {"@type":"Question","name":"How do I install a dockndevai MCP server?","acceptedAnswer":{"@type":"Answer","text":"Most servers install with a single npx command, for example npx -y @dockndevai/mcp-kubernetes, and need Node 22 or newer. mcp-laya is a Python server and installs with pipx install mcp-laya. Start in read-only mode and raise the mode only when you need writes."}},
+      {"@type":"Question","name":"Are these MCP servers safe to give an AI agent?","acceptedAnswer":{"@type":"Answer","text":"They are built to be safe by default. Servers start read-only, write and admin tools are not registered until you raise the access mode, resources can be allowlisted or protected, destructive operations are gated behind an explicit flag, high-impact actions ask a human to approve, and every guarded operation is written to a JSON audit log with secrets redacted."}},
+      {"@type":"Question","name":"Which AI clients do they work with?","acceptedAnswer":{"@type":"Answer","text":"Claude, Cursor, Codex, VS Code and Windsurf. Per-client setup is in each repository's docs/CLIENTS.md."}},
+      {"@type":"Question","name":"Which server is not on npm?","acceptedAnswer":{"@type":"Answer","text":"mcp-laya. It is a Python server published on PyPI and installs with pipx install mcp-laya."}}
+    ]
+  }
+  </script>
   <!-- SERVERS-JSONLD:START -->
   <!-- Structured data: the suite as an ItemList of SoftwareApplications (generated by scripts/build-servers.mjs) -->
   <script type="application/ld+json">
@@ -75,28 +112,28 @@
     "description": "Safe-by-default Model Context Protocol servers for AI agents operating real infrastructure and knowledge.",
     "url": "https://dockndevai.github.io/",
     "itemListElement": [
-      {"@type":"SoftwareApplication","position":1,"name":"mcp-kafka","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-kafka","description":"MCP server for Apache Kafka — monitor & manage clusters, topics, and consumer groups (with lag), with security modes and access-control flags."},
-      {"@type":"SoftwareApplication","position":2,"name":"mcp-kubernetes","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-kubernetes","description":"MCP server for Kubernetes — multi-cluster ops with security modes (read-only/read-write/admin) and access-control flags."},
-      {"@type":"SoftwareApplication","position":3,"name":"mcp-azure-devops","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-azure-devops","description":"MCP server for Azure DevOps — boards, repos, pipelines, projects — with governance controls (access modes, project scoping, protected projects, delete gating, typed confirmation)."},
-      {"@type":"SoftwareApplication","position":4,"name":"mcp-azure","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-azure","description":"MCP server for Azure (Resource Manager) — inventory, tags, VM power, lifecycle — with governance controls (scoping, protected groups, location allowlist, delete gating, confirmation)."},
-      {"@type":"SoftwareApplication","position":5,"name":"mcp-percona-pg","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-percona-pg","description":"MCP server for the Percona Operator for PostgreSQL — manage PostgreSQL + PgBouncer, pooling, backups/PITR, and DR with safe-by-default security flags."},
-      {"@type":"SoftwareApplication","position":6,"name":"mcp-keycloak","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-keycloak","description":"MCP server for Keycloak — multi-realm admin with security modes (read-only/read-write/admin) and access-control flags."},
-      {"@type":"SoftwareApplication","position":7,"name":"mcp-clickhouse","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-clickhouse","description":"MCP server for ClickHouse — explore, query, and manage with SQL-classification-based security modes and access-control flags."},
-      {"@type":"SoftwareApplication","position":8,"name":"mcp-debezium","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-debezium","description":"MCP server for Debezium / Kafka Connect — monitor & manage CDC connectors with security modes and access-control flags."},
-      {"@type":"SoftwareApplication","position":9,"name":"mcp-grafana","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-grafana","description":"MCP server for Grafana — search & edit dashboards, query datasources (Prometheus/Loki/SQL), inspect alerts, with safe-by-default access modes."},
-      {"@type":"SoftwareApplication","position":10,"name":"mcp-oci","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-oci","description":"MCP server for Oracle Cloud (OCI) — live resource discovery, dependency mapping, and Terraform generation, with security modes and access-control flags."},
-      {"@type":"SoftwareApplication","position":11,"name":"mcp-outlook","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-outlook","description":"Safe-by-default MCP server for Microsoft Outlook mail (Microsoft Graph) — read, search, draft, send, reply, forward and organize email, with browser sign-in."},
-      {"@type":"SoftwareApplication","position":12,"name":"ossian-mcp","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/ossian-mcp","description":"MCP server for Ossian — ask your own documents with citations, and give an agent memory that persists"},
-      {"@type":"SoftwareApplication","position":13,"name":"mcp-cdp","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-cdp","description":"Model Context Protocol server that drives an Electron/Chrome app over the DevTools Protocol (CDP) — DOM, console, network, click/type/navigate and gated JS eval — safe by default, cross-OS."},
-      {"@type":"SoftwareApplication","position":14,"name":"mcp-macos","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-macos","description":"Safe-by-default MCP server to observe & operate a Mac — files, processes, apps, shell, AppleScript, GUI."},
-      {"@type":"SoftwareApplication","position":15,"name":"mcp-mac-control","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-mac-control","description":"Full macOS control MCP server — drive a Mac like a human: shell, AppleScript, files, processes, and human-like GUI (click, drag, scroll, type). Full control by default; opt-in safe mode."},
-      {"@type":"SoftwareApplication","position":16,"name":"mcp-teams","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-teams","description":"Safe-by-default MCP server for Microsoft Teams (Microsoft Graph) — read teams, channels, chats and messages, and post/reply/send, with browser sign-in."},
-      {"@type":"SoftwareApplication","position":17,"name":"mcp-openshift","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-openshift","description":"Safe-by-default MCP server for OpenShift / Kubernetes — projects, pods, logs, deployments, routes and more, with username/password (local IdP) or token auth."},
-      {"@type":"SoftwareApplication","position":18,"name":"mcp-github-enterprise","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-github-enterprise","description":"Safe-by-default MCP server for GitHub Enterprise — orgs, repos, teams, rulesets, security alerts & Actions, with a security-posture baseline and governance controls (read-only by default, org-scoped, audited, human-confirmed)."},
-      {"@type":"SoftwareApplication","position":19,"name":"mcp-android","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-android","description":"MCP server to control an Android device over ADB — screenshots, taps, typing, app launch, alarms, notifications — safe-by-default with access modes and gated destructive ops."},
-      {"@type":"SoftwareApplication","position":20,"name":"mcp-ios","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-ios","description":"MCP server to drive a physical iPhone/iPad over Appium + WebDriverAgent (XCUITest) — safe-by-default with access modes and gated destructive ops."},
-      {"@type":"SoftwareApplication","position":21,"name":"mcp-postgres","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-postgres","description":"Governed PostgreSQL MCP server: schema exploration, read-only SQL, query plans & safe changes for AI agents. Read-only by default."},
-      {"@type":"SoftwareApplication","position":22,"name":"mcp-laya","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-laya","description":"Safe-by-default MCP server for Laya — fast, local, non-autoregressive typed decisions (classify / score / yes-no) for AI agents, in 100+ languages."}
+      {"@type":"SoftwareApplication","position":1,"name":"mcp-kafka","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-kafka","description":"MCP server for Apache Kafka — monitor & manage clusters, topics, and consumer groups (with lag), with security modes and access-control flags.","author":{"@id":"https://dockndevai.github.io/#person"},"downloadUrl":"https://www.npmjs.com/package/@dockndevai/mcp-kafka"},
+      {"@type":"SoftwareApplication","position":2,"name":"mcp-kubernetes","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-kubernetes","description":"MCP server for Kubernetes — multi-cluster ops with security modes (read-only/read-write/admin) and access-control flags.","author":{"@id":"https://dockndevai.github.io/#person"},"downloadUrl":"https://www.npmjs.com/package/@dockndevai/mcp-kubernetes"},
+      {"@type":"SoftwareApplication","position":3,"name":"mcp-azure-devops","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-azure-devops","description":"MCP server for Azure DevOps — boards, repos, pipelines, projects — with governance controls (access modes, project scoping, protected projects, delete gating, typed confirmation).","author":{"@id":"https://dockndevai.github.io/#person"},"downloadUrl":"https://www.npmjs.com/package/@dockndevai/mcp-azure-devops"},
+      {"@type":"SoftwareApplication","position":4,"name":"mcp-azure","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-azure","description":"MCP server for Azure (Resource Manager) — inventory, tags, VM power, lifecycle — with governance controls (scoping, protected groups, location allowlist, delete gating, confirmation).","author":{"@id":"https://dockndevai.github.io/#person"},"downloadUrl":"https://www.npmjs.com/package/@dockndevai/mcp-azure"},
+      {"@type":"SoftwareApplication","position":5,"name":"mcp-percona-pg","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-percona-pg","description":"MCP server for the Percona Operator for PostgreSQL — manage PostgreSQL + PgBouncer, pooling, backups/PITR, and DR with safe-by-default security flags.","author":{"@id":"https://dockndevai.github.io/#person"},"downloadUrl":"https://www.npmjs.com/package/@dockndevai/mcp-percona-pg"},
+      {"@type":"SoftwareApplication","position":6,"name":"mcp-keycloak","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-keycloak","description":"MCP server for Keycloak — multi-realm admin with security modes (read-only/read-write/admin) and access-control flags.","author":{"@id":"https://dockndevai.github.io/#person"},"downloadUrl":"https://www.npmjs.com/package/@dockndevai/mcp-keycloak"},
+      {"@type":"SoftwareApplication","position":7,"name":"mcp-clickhouse","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-clickhouse","description":"MCP server for ClickHouse — explore, query, and manage with SQL-classification-based security modes and access-control flags.","author":{"@id":"https://dockndevai.github.io/#person"},"downloadUrl":"https://www.npmjs.com/package/@dockndevai/mcp-clickhouse"},
+      {"@type":"SoftwareApplication","position":8,"name":"mcp-debezium","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-debezium","description":"MCP server for Debezium / Kafka Connect — monitor & manage CDC connectors with security modes and access-control flags.","author":{"@id":"https://dockndevai.github.io/#person"},"downloadUrl":"https://www.npmjs.com/package/@dockndevai/mcp-debezium"},
+      {"@type":"SoftwareApplication","position":9,"name":"mcp-grafana","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-grafana","description":"MCP server for Grafana — search & edit dashboards, query datasources (Prometheus/Loki/SQL), inspect alerts, with safe-by-default access modes.","author":{"@id":"https://dockndevai.github.io/#person"},"downloadUrl":"https://www.npmjs.com/package/@dockndevai/mcp-grafana"},
+      {"@type":"SoftwareApplication","position":10,"name":"mcp-oci","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-oci","description":"MCP server for Oracle Cloud (OCI) — live resource discovery, dependency mapping, and Terraform generation, with security modes and access-control flags.","author":{"@id":"https://dockndevai.github.io/#person"},"downloadUrl":"https://www.npmjs.com/package/@dockndevai/mcp-oci"},
+      {"@type":"SoftwareApplication","position":11,"name":"mcp-outlook","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-outlook","description":"Safe-by-default MCP server for Microsoft Outlook mail (Microsoft Graph) — read, search, draft, send, reply, forward and organize email, with browser sign-in.","author":{"@id":"https://dockndevai.github.io/#person"},"downloadUrl":"https://www.npmjs.com/package/@dockndevai/mcp-outlook"},
+      {"@type":"SoftwareApplication","position":12,"name":"ossian-mcp","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/ossian-mcp","description":"MCP server for Ossian — ask your own documents with citations, and give an agent memory that persists","author":{"@id":"https://dockndevai.github.io/#person"},"downloadUrl":"https://www.npmjs.com/package/ossian-mcp"},
+      {"@type":"SoftwareApplication","position":13,"name":"mcp-cdp","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-cdp","description":"Model Context Protocol server that drives an Electron/Chrome app over the DevTools Protocol (CDP) — DOM, console, network, click/type/navigate and gated JS eval — safe by default, cross-OS.","author":{"@id":"https://dockndevai.github.io/#person"},"downloadUrl":"https://www.npmjs.com/package/@dockndevai/mcp-cdp"},
+      {"@type":"SoftwareApplication","position":14,"name":"mcp-macos","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-macos","description":"Safe-by-default MCP server to observe & operate a Mac — files, processes, apps, shell, AppleScript, GUI.","author":{"@id":"https://dockndevai.github.io/#person"},"downloadUrl":"https://www.npmjs.com/package/@dockndevai/mcp-macos"},
+      {"@type":"SoftwareApplication","position":15,"name":"mcp-mac-control","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-mac-control","description":"Full macOS control MCP server — drive a Mac like a human: shell, AppleScript, files, processes, and human-like GUI (click, drag, scroll, type). Full control by default; opt-in safe mode.","author":{"@id":"https://dockndevai.github.io/#person"},"downloadUrl":"https://www.npmjs.com/package/@dockndevai/mcp-mac-control"},
+      {"@type":"SoftwareApplication","position":16,"name":"mcp-teams","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-teams","description":"Safe-by-default MCP server for Microsoft Teams (Microsoft Graph) — read teams, channels, chats and messages, and post/reply/send, with browser sign-in.","author":{"@id":"https://dockndevai.github.io/#person"},"downloadUrl":"https://www.npmjs.com/package/@dockndevai/mcp-teams"},
+      {"@type":"SoftwareApplication","position":17,"name":"mcp-openshift","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-openshift","description":"Safe-by-default MCP server for OpenShift / Kubernetes — projects, pods, logs, deployments, routes and more, with username/password (local IdP) or token auth.","author":{"@id":"https://dockndevai.github.io/#person"},"downloadUrl":"https://www.npmjs.com/package/@dockndevai/mcp-openshift"},
+      {"@type":"SoftwareApplication","position":18,"name":"mcp-github-enterprise","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-github-enterprise","description":"Safe-by-default MCP server for GitHub Enterprise — orgs, repos, teams, rulesets, security alerts & Actions, with a security-posture baseline and governance controls (read-only by default, org-scoped, audited, human-confirmed).","author":{"@id":"https://dockndevai.github.io/#person"},"downloadUrl":"https://www.npmjs.com/package/@dockndevai/mcp-github-enterprise"},
+      {"@type":"SoftwareApplication","position":19,"name":"mcp-android","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-android","description":"MCP server to control an Android device over ADB — screenshots, taps, typing, app launch, alarms, notifications — safe-by-default with access modes and gated destructive ops.","author":{"@id":"https://dockndevai.github.io/#person"},"downloadUrl":"https://www.npmjs.com/package/@dockndevai/mcp-android"},
+      {"@type":"SoftwareApplication","position":20,"name":"mcp-ios","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-ios","description":"MCP server to drive a physical iPhone/iPad over Appium + WebDriverAgent (XCUITest) — safe-by-default with access modes and gated destructive ops.","author":{"@id":"https://dockndevai.github.io/#person"},"downloadUrl":"https://www.npmjs.com/package/@dockndevai/mcp-ios"},
+      {"@type":"SoftwareApplication","position":21,"name":"mcp-postgres","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-postgres","description":"Governed PostgreSQL MCP server: schema exploration, read-only SQL, query plans & safe changes for AI agents. Read-only by default.","author":{"@id":"https://dockndevai.github.io/#person"},"downloadUrl":"https://www.npmjs.com/package/@dockndevai/mcp-postgres"},
+      {"@type":"SoftwareApplication","position":22,"name":"mcp-laya","applicationCategory":"DeveloperApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://github.com/dockndevai/mcp-laya","description":"Safe-by-default MCP server for Laya — fast, local, non-autoregressive typed decisions (classify / score / yes-no) for AI agents, in 100+ languages.","author":{"@id":"https://dockndevai.github.io/#person"},"downloadUrl":"https://pypi.org/project/mcp-laya/"}
     ]
   }
   </script>
@@ -395,6 +432,7 @@
         <a class="link desk" href="#ondevice">On-device &amp; voice</a>
         <a class="link desk" href="#writing">Writing</a>
         <a class="link desk" href="#governance">Security model</a>
+        <a class="link desk" href="#faq">FAQ</a>
         <a class="icon-btn" href="https://github.com/dockndevai" rel="me" aria-label="GitHub" title="GitHub">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.3-1.7-1.3-1.7-1.05-.72.08-.7.08-.7 1.17.08 1.78 1.2 1.78 1.2 1.04 1.78 2.73 1.27 3.4.97.1-.75.4-1.27.73-1.56-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.4-5.28 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/></svg>
         </a>
@@ -432,10 +470,10 @@
           <a class="btn ghost" href="#governance">The security model</a>
         </div>
         <div class="stats" id="heroStats">
-          <div class="st"><span class="n" data-count="22">0</span><span class="l">MCP servers</span></div>
-          <div class="st"><span class="n" data-count="30" data-suffix="k+">0</span><span class="l">downloads</span></div>
-          <div class="st"><span class="n" data-count="40" data-suffix="+">0</span><span class="l">open-source repos</span></div>
-          <div class="st"><span class="n" data-count="6">0</span><span class="l">focus areas</span></div>
+          <div class="st"><span class="n" data-count="22">22</span><span class="l">MCP servers</span></div>
+          <div class="st"><span class="n" data-count="30" data-suffix="k+">30k+</span><span class="l">downloads</span></div>
+          <div class="st"><span class="n" data-count="40" data-suffix="+">40+</span><span class="l">open-source repos</span></div>
+          <div class="st"><span class="n" data-count="6">6</span><span class="l">focus areas</span></div>
         </div>
         <div class="trust">
           <span>on <b>npm</b>, <b>PyPI</b>, <b>Maven</b> + the Official <b>MCP Registry</b></span>
@@ -916,8 +954,25 @@ claude mcp add kubernetes \
       </div>
     </section>
 
+    <!-- ===== FAQ (static HTML; mirrored in the FAQPage JSON-LD in <head>) ===== -->
+    <section id="faq">
+      <div class="wrap">
+        <span class="eyebrow reveal">FAQ</span>
+        <h2 class="reveal">Questions about the MCP servers</h2>
+        <p class="sub reveal">Short answers, drawn from the sections above.</p>
+        <div class="feat">
+          <div class="c"><h3>What is an MCP server?</h3><p>A Model Context Protocol (MCP) server lets an AI agent use a real system through a standard set of tools. Each of the 22 dockndevai servers runs over stdio and starts read-only, so an agent can inspect a system before you let it change anything.</p></div>
+          <div class="c"><h3>What is an MCP server for Kafka?</h3><p><a href="#p-mcp-kafka">mcp-kafka</a> lets an agent monitor and manage Apache Kafka clusters, topics and consumer groups (with lag), with security modes and access-control flags. Install it with <code>npx -y @dockndevai/mcp-kafka</code>. <a href="#p-mcp-debezium">mcp-debezium</a> covers Debezium and Kafka Connect connectors.</p></div>
+          <div class="c"><h3>How do I install a dockndevai MCP server?</h3><p>Most servers install with a single <code>npx</code> command, for example <code>npx -y @dockndevai/mcp-kubernetes</code>, and need Node 22 or newer. <a href="#p-mcp-laya">mcp-laya</a> is a Python server and installs with <code>pipx install mcp-laya</code>. Start in <code>read-only</code> mode and raise the mode only when you need writes.</p></div>
+          <div class="c"><h3>Are these MCP servers safe to give an AI agent?</h3><p>They are built to be safe by default. Servers start read-only, write and admin tools are not registered until you raise the access mode, resources can be allowlisted or protected, destructive operations are gated behind an explicit flag, high-impact actions ask a human to approve, and every guarded operation is written to a JSON audit log with secrets redacted. See the <a href="#governance">security model</a>.</p></div>
+          <div class="c"><h3>Which AI clients do they work with?</h3><p>Claude, Cursor, Codex, VS Code and Windsurf. Per-client setup is in each repository's <code>docs/CLIENTS.md</code>.</p></div>
+          <div class="c"><h3>Which server is not on npm?</h3><p><a href="#p-mcp-laya">mcp-laya</a>. It is a Python server published on <a href="https://pypi.org/project/mcp-laya/">PyPI</a> and installs with <code>pipx install mcp-laya</code>.</p></div>
+        </div>
+      </div>
+    </section>
+
     <!-- ===== Around the web ===== -->
-    <section id="elsewhere" style="background:var(--bg-soft)">
+    <section id="elsewhere"style="background:var(--bg-soft)">
       <div class="wrap">
         <span class="eyebrow reveal">Around the web</span>
         <h2 class="reveal">Where I share &amp; ship</h2>
@@ -954,6 +1009,8 @@ claude mcp add kubernetes \
         <a href="https://www.npmjs.com/~dockndevai">npm</a>
         <a href="https://mvnrepository.com/search?q=io.github.dockndevai">Maven</a>
         <a href="https://registry.modelcontextprotocol.io/">MCP Registry</a>
+        <a href="#faq">FAQ</a>
+        <a href="/llms.txt">llms.txt</a>
       </div>
     </div>
   </footer>

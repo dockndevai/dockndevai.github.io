@@ -1,4 +1,52 @@
 User-agent: *
 Allow: /
 
+# Search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# AI search and answer engines (these fetch pages to cite them)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# AI training crawlers. Allowed by default. To opt out of model training but
+# keep appearing in search and AI answers, change "Allow: /" to "Disallow: /"
+# in the four groups below (GPTBot, CCBot, Google-Extended, Applebot-Extended)
+# and leave all the groups above and ClaudeBot unchanged.
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
 Sitemap: https://dockndevai.github.io/sitemap.xml

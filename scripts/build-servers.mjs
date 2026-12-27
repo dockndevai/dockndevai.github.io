@@ -254,6 +254,9 @@ function renderJsonLd(servers) {
       url: s.html_url,
     };
     if (s.description) item.description = s.description;
+    item.author = { '@id': 'https://dockndevai.github.io/#person' };
+    if (s.npm) item.downloadUrl = `https://www.npmjs.com/package/${s.npm}`;
+    else if (s.pypi) item.downloadUrl = `https://pypi.org/project/${s.pypi}/`;
     return '      ' + JSON.stringify(item);
   });
   return [
