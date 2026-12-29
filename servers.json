@@ -19,32 +19,8 @@
     "mcpName": "io.github.dockndevai/mcp-kafka",
     "install": "npx -y @dockndevai/mcp-kafka",
     "downloads": {
-      "total": 4795,
-      "last30": 610
-    }
-  },
-  {
-    "name": "mcp-kubernetes",
-    "description": "MCP server for Kubernetes — multi-cluster ops with security modes (read-only/read-write/admin) and access-control flags.",
-    "html_url": "https://github.com/dockndevai/mcp-kubernetes",
-    "homepage": "https://dockndevai.github.io/",
-    "stars": 3,
-    "language": "TypeScript",
-    "topics": [
-      "devops",
-      "k8s",
-      "kubernetes",
-      "llm",
-      "mcp",
-      "model-context-protocol"
-    ],
-    "npm": "@dockndevai/mcp-kubernetes",
-    "pypi": null,
-    "mcpName": "io.github.dockndevai/mcp-kubernetes",
-    "install": "npx -y @dockndevai/mcp-kubernetes",
-    "downloads": {
-      "total": 3885,
-      "last30": 671
+      "total": 4816,
+      "last30": 620
     }
   },
   {
@@ -67,7 +43,31 @@
     "mcpName": "io.github.dockndevai/mcp-azure-devops",
     "install": "npx -y @dockndevai/mcp-azure-devops",
     "downloads": {
-      "total": 3874,
+      "total": 3927,
+      "last30": 723
+    }
+  },
+  {
+    "name": "mcp-kubernetes",
+    "description": "MCP server for Kubernetes — multi-cluster ops with security modes (read-only/read-write/admin) and access-control flags.",
+    "html_url": "https://github.com/dockndevai/mcp-kubernetes",
+    "homepage": "https://dockndevai.github.io/",
+    "stars": 3,
+    "language": "TypeScript",
+    "topics": [
+      "devops",
+      "k8s",
+      "kubernetes",
+      "llm",
+      "mcp",
+      "model-context-protocol"
+    ],
+    "npm": "@dockndevai/mcp-kubernetes",
+    "pypi": null,
+    "mcpName": "io.github.dockndevai/mcp-kubernetes",
+    "install": "npx -y @dockndevai/mcp-kubernetes",
+    "downloads": {
+      "total": 3907,
       "last30": 685
     }
   },
@@ -91,8 +91,8 @@
     "mcpName": "io.github.dockndevai/mcp-azure",
     "install": "npx -y @dockndevai/mcp-azure",
     "downloads": {
-      "total": 3581,
-      "last30": 606
+      "total": 3603,
+      "last30": 617
     }
   },
   {
@@ -116,8 +116,8 @@
     "mcpName": "io.github.dockndevai/mcp-percona-pg",
     "install": "npx -y @dockndevai/mcp-percona-pg",
     "downloads": {
-      "total": 3521,
-      "last30": 714
+      "total": 3543,
+      "last30": 725
     }
   },
   {
@@ -139,8 +139,8 @@
     "mcpName": "io.github.dockndevai/mcp-keycloak",
     "install": "npx -y @dockndevai/mcp-keycloak",
     "downloads": {
-      "total": 3482,
-      "last30": 593
+      "total": 3495,
+      "last30": 597
     }
   },
   {
@@ -163,8 +163,8 @@
     "mcpName": "io.github.dockndevai/mcp-clickhouse",
     "install": "npx -y @dockndevai/mcp-clickhouse",
     "downloads": {
-      "total": 3477,
-      "last30": 707
+      "total": 3492,
+      "last30": 712
     }
   },
   {
@@ -187,8 +187,8 @@
     "mcpName": "io.github.dockndevai/mcp-debezium",
     "install": "npx -y @dockndevai/mcp-debezium",
     "downloads": {
-      "total": 3238,
-      "last30": 568
+      "total": 3255,
+      "last30": 576
     }
   },
   {
@@ -204,8 +204,8 @@
     "mcpName": "io.github.dockndevai/mcp-grafana",
     "install": "npx -y @dockndevai/mcp-grafana",
     "downloads": {
-      "total": 2989,
-      "last30": 464
+      "total": 3001,
+      "last30": 469
     }
   },
   {
@@ -229,8 +229,8 @@
     "mcpName": "io.github.dockndevai/mcp-oci",
     "install": "npx -y @dockndevai/mcp-oci",
     "downloads": {
-      "total": 2767,
-      "last30": 546
+      "total": 2781,
+      "last30": 540
     }
   },
   {
@@ -255,8 +255,8 @@
     "mcpName": "io.github.dockndevai/mcp-outlook",
     "install": "npx -y @dockndevai/mcp-outlook",
     "downloads": {
-      "total": 2590,
-      "last30": 500
+      "total": 2613,
+      "last30": 512
     }
   },
   {
@@ -282,8 +282,8 @@
     "mcpName": "io.github.dockndevai/ossian-mcp",
     "install": "npx -y ossian-mcp",
     "downloads": {
-      "total": 2124,
-      "last30": 408
+      "total": 2139,
+      "last30": 413
     }
   },
   {
@@ -307,8 +307,8 @@
     "mcpName": "io.github.dockndevai/mcp-cdp",
     "install": "npx -y @dockndevai/mcp-cdp",
     "downloads": {
-      "total": 1811,
-      "last30": 385
+      "total": 1825,
+      "last30": 391
     }
   },
   {
@@ -324,8 +324,8 @@
     "mcpName": "io.github.dockndevai/mcp-macos",
     "install": "npx -y @dockndevai/mcp-macos",
     "downloads": {
-      "total": 1783,
-      "last30": 363
+      "total": 1798,
+      "last30": 372
     }
   },
   {
@@ -350,8 +350,8 @@
     "mcpName": "io.github.dockndevai/mcp-mac-control",
     "install": "npx -y @dockndevai/mcp-mac-control",
     "downloads": {
-      "total": 1685,
-      "last30": 395
+      "total": 1698,
+      "last30": 404
     }
   },
   {
@@ -376,8 +376,8 @@
     "mcpName": "io.github.dockndevai/mcp-teams",
     "install": "npx -y @dockndevai/mcp-teams",
     "downloads": {
-      "total": 1546,
-      "last30": 395
+      "total": 1561,
+      "last30": 401
     }
   },
   {
@@ -401,8 +401,8 @@
     "mcpName": "io.github.dockndevai/mcp-openshift",
     "install": "npx -y @dockndevai/mcp-openshift",
     "downloads": {
-      "total": 1350,
-      "last30": 331
+      "total": 1364,
+      "last30": 336
     }
   },
   {
@@ -427,8 +427,8 @@
     "mcpName": "io.github.dockndevai/mcp-github-enterprise",
     "install": "npx -y @dockndevai/mcp-github-enterprise",
     "downloads": {
-      "total": 1314,
-      "last30": 377
+      "total": 1325,
+      "last30": 376
     }
   },
   {
@@ -452,8 +452,8 @@
     "mcpName": "io.github.dockndevai/mcp-android",
     "install": "npx -y @dockndevai/mcp-android",
     "downloads": {
-      "total": 1301,
-      "last30": 418
+      "total": 1317,
+      "last30": 427
     }
   },
   {
@@ -478,8 +478,8 @@
     "mcpName": "io.github.dockndevai/mcp-ios",
     "install": "npx -y @dockndevai/mcp-ios",
     "downloads": {
-      "total": 1257,
-      "last30": 355
+      "total": 1270,
+      "last30": 362
     }
   },
   {
@@ -504,7 +504,7 @@
     "mcpName": "io.github.dockndevai/mcp-postgres",
     "install": "npx -y @dockndevai/mcp-postgres",
     "downloads": {
-      "total": 621,
+      "total": 629,
       "last30": 320
     }
   },
@@ -531,7 +531,7 @@
     "install": "pipx install mcp-laya",
     "downloads": {
       "total": null,
-      "last30": 246
+      "last30": 243
     }
   }
 ]
